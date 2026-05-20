@@ -1,0 +1,176 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #1a1a2e;
+    color: #eee;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+    min-height: 100vh;
+}
+
+#app {
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 24px;
+    color: #e94560;
+}
+
+#buscaContainer {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+#inputPokemon {
+    flex: 1;
+    padding: 10px 14px;
+    border: 2px solid #333;
+    border-radius: 8px;
+    background: #16213e;
+    color: #eee;
+    font-size: 1rem;
+    outline: none;
+}
+
+#inputPokemon:focus {
+    border-color: #e94560;
+}
+
+#btnBuscar {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #e94560;
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+#btnBuscar:hover {
+    background: #c73650;
+}
+
+#resultado {
+    min-height: 100px;
+}
+
+.pokemon-card {
+    background: #16213e;
+    border-radius: 16px;
+    padding: 24px;
+    text-align: center;
+}
+
+.pokemon-card img {
+    width: 180px;
+    height: 180px;
+    image-rendering: pixelated;
+}
+
+.pokemon-card h2 {
+    text-transform: capitalize;
+    font-size: 1.6rem;
+    margin: 8px 0;
+}
+
+.pokemon-card .numero {
+    color: #888;
+    font-size: 0.9rem;
+    margin-bottom: 12px;
+}
+
+.tipos {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.tipo {
+    padding: 4px 14px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    text-transform: capitalize;
+    color: #fff;
+}
+
+.stats {
+    text-align: left;
+}
+
+.stat-linha {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 6px;
+}
+
+.stat-nome {
+    width: 110px;
+    font-size: 0.8rem;
+    text-transform: capitalize;
+    color: #aaa;
+}
+
+.stat-barra {
+    flex: 1;
+    height: 8px;
+    background: #333;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.stat-barra-preenchida {
+    height: 100%;
+    border-radius: 4px;
+    transition: width 0.5s ease;
+}
+
+.stat-valor {
+    width: 30px;
+    text-align: right;
+    font-size: 0.8rem;
+}
+
+.mensagem-erro {
+    color: #e94560;
+    font-size: 1rem;
+    padding: 20px;
+}
+
+.carregando {
+    color: #888;
+    font-size: 1rem;
+    padding: 20px;
+}
+
+.tipo-fire { background: #f08030; }
+.tipo-water { background: #6890f0; }
+.tipo-grass { background: #78c850; }
+.tipo-electric { background: #f8d030; color: #333; }
+.tipo-ice { background: #98d8d8; color: #333; }
+.tipo-fighting { background: #c03028; }
+.tipo-poison { background: #a040a0; }
+.tipo-ground { background: #e0c068; color: #333; }
+.tipo-flying { background: #a890f0; }
+.tipo-psychic { background: #f85888; }
+.tipo-bug { background: #a8b820; color: #333; }
+.tipo-rock { background: #b8a038; }
+.tipo-ghost { background: #705898; }
+.tipo-dragon { background: #7038f8; }
+.tipo-dark { background: #705848; }
+.tipo-steel { background: #b8b8d0; color: #333; }
+.tipo-fairy { background: #ee99ac; color: #333; }
+.tipo-normal { background: #a8a878; color: #333; }
